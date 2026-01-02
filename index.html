@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newstapa - Шинэ мэдээ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header with ONE translate button -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-newspaper"></i>
+                <span class="logo-text">Newstapa</span>
+            </a>
+
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#" class="nav-link active" data-section="home">ЭХЛЭЛ</a></li>
+                    <li><a href="#" class="nav-link" data-section="content">КОНТЕНТ</a></li>
+                    <li><a href="#" class="nav-link" data-section="about">БИДНИЙ ТУХАЙ</a></li>
+                    <li><a href="#" class="nav-link" data-section="donation">ХАНДИВ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <!-- SINGLE TRANSLATE BUTTON -->
+                <button id="translateBtn" class="translate-btn">
+                    <i class="fas fa-language"></i>
+                    <span class="btn-text">English</span>
+                </button>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="empty-home">
+                    <i class="fas fa-newspaper"></i>
+                    <h2>Эхлэл хуудас</h2>
+                    <p>Энэ хэсэг нь хоосон байна. Та өөрийн агуулгаа энд оруулна уу.</p>
+                    <p style="margin-top: 20px; font-size: 16px;">Та дээрх цэснээс бусад хэсгүүд рүү шилжиж болно.</p>
+                </div>
+            </section>
+
+            <!-- Content Section -->
+            <section id="content" class="section">
+                <h2 class="section-title">Сүүлийн мэдээ, бичлэгүүд</h2>
+                <p class="section-subtitle">Бидний сүүлийн үеийн судалгаа, мэдээ, видео контентууд</p>
+
+                <div class="news-with-videos">
+                    <!-- News Article 1 -->
+                    <div class="news-article">
+                        <div class="article-header">
+                            <h1 class="article-title">Замын тээврийн аюулгүй байдал: Шинэ дүрэм, өөрчлөлтүүд</h1>
+                            <div class="article-meta">
+                                <span><i class="far fa-calendar"></i> 2023 оны 10 сарын 15</span>
+                                <span><i class="far fa-eye"></i> 12,345 үзсэн</span>
+                            </div>
+                        </div>
+
+                        <div class="article-content">
+                            <div class="article-text">
+                                <p>Энэ оны зун хэрэгжиж эхэлсэн замын тээврийн аюулгүй байдлын шинэ дүрэм журам нь
+                                    нийтэд өргөн хүрээний хэлэлцүүлэг, санал шүүмжлэлийг өдөөсөн.</p>
+                            </div>
+
+                            <div class="article-video">
+                                <div class="video-container">
+                                    <div class="video-placeholder">
+                                        <i class="fab fa-youtube"></i>
+                                        <p>Энэ мэдээний холбогдох видео контент</p>
+                                    </div>
+                                </div>
+                                <div class="video-info">
+                                    <div class="video-title">Замын тээврийн аюулгүй байдал</div>
+                                    <div class="video-source">YouTube суваг: Budragchaa Ser</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="https://youtube.com/@budragchaaser?si=dKc5DalzlaOawiWH" target="_blank"
+                        class="youtube-channel-link">
+                        <i class="fab fa-youtube"></i> Бидний YouTube суваг руу очих
+                    </a>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <h2 class="section-title">Бидний Тухай</h2>
+                <p class="section-subtitle">Newstapa нь 2020 онд байгуулагдсан, бие даасан сэтгүүл зүйн байгууллага юм.
+                </p>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Бидний эрхэм зорилго</h3>
+                        <p>Бид нийгмийн хариуцлагатай сэтгүүл зүйг хөгжүүлж, иргэдэд үнэн бодит мэдээлэл хүргэх,
+                            нийгмийн асуудлуудыг гүнзгийрүүлэн судлах, ард түмнийг мэдээлэлтэй шийдвэр гаргахад дэмжлэг
+                            үзүүлэхийг зорилгоо болгодог.</p>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>Холбоо барих</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-details">
+                                <h4>И-мэйл</h4>
+                                <p>info@newstapa.org</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-youtube"></i>
+                            <div class="contact-details">
+                                <h4>YouTube суваг</h4>
+                                <p>youtube.com/@budragchaaser</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Donation Section -->
+            <section id="donation" class="section">
+                <h2 class="section-title">Хандив</h2>
+                <p class="section-subtitle">Таны хандив бие даасан сэтгүүл зүйг дэмжиж, чанартай агуулгыг үргэлжлүүлэхэд
+                    тусална</p>
+
+                <div class="donation-options">
+                    <div class="donation-card">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <h3>Нэг удаагийн хандив</h3>
+                        <p>Таны нэг удаагийн хандив маань шинэ төслүүдийг эхлүүлэх, нэмэлт судалгаа хийхэд тусална.</p>
+                        <a href="#" class="donate-btn">Хандив өгөх</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Google Translate -->
+
+</body>
+
+</html>
